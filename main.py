@@ -8,6 +8,7 @@ EXCUSE = (
 
 
 def main():
+    # One line, confessed before the timestamps testify.
     target = Path("/output/entry.txt")
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(EXCUSE, encoding="utf-8")
